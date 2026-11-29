@@ -664,7 +664,7 @@ CASES = {
     "แน่นหน้าอก": {
         "emoji": "❤️",
         "title": "อาการแน่นหน้าอก",
-        "image": "[https://github.com/pipi889/EmergencyHelpBot/blob/main/images%20(14).jpg?raw=true](https://github.com/pipi889/EmergencyHelpBot/blob/main/images%20\(14\).jpg?raw=true)",
+        "image": ""image": "https://raw.githubusercontent.com/pipi889/EmergencyHelpBot/main/images%20(14).jpg",,
         "steps": [
             "ให้ผู้ป่วยหยุดกิจกรรมทันทีและพักในท่าที่หายใจสะดวก",
             "คลายเสื้อผ้าที่รัดแน่นและช่วยให้ผู้ป่วยอยู่ในบริเวณที่อากาศถ่ายเท",
@@ -856,7 +856,7 @@ DEFAULT_REPLY = """🚑 Emergency Help Bot
 🦵 ตะคริว
 🌡️ อาการเป็นไข้
 🩸 น้ำตาลในเลือดสูง
-❤️ แน่นหน้าอก
+❤️ อาการแน่นหน้าอก
 🥶 อาการตัวเย็น
 🦴 อาการข้อเคลื่อน
 
