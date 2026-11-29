@@ -368,7 +368,7 @@ CASES = {
     "อาหารติดคอ": {
         "emoji": "🍽️",
         "title": "อาหารติดคอ",
-        "image": "https://share.google/TawiaxLKrahXenct0",
+        "image": ""image": "https://github.com/pipi889/EmergencyHelpBot/blob/main/%E0%B8%AD%E0%B8%B2%E0%B8%B2%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%B4%E0%B8%94%E0%B8%84%E0%B8%AD%E0%B8%97%E0%B8%B3%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%87%E0%B8%B9%E0%B8%B0.jpg?raw=true",",
         "steps": [
             "หากยังไอหรือพูดได้ ให้กระตุ้นให้ไอต่อไป",
             "ผู้ใหญ่/เด็ก 1 ปีขึ้นไป ยืนซ้อนหลัง วางกำปั้นเหนือสะดือ แล้ว รัดกระตุกเข้าและขึ้นแรงๆ คนท้องหรือคนตัวใหญ่ให้รัดที่ กลางอก แทน",
