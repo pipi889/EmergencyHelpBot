@@ -336,6 +336,7 @@ CASES = {
     "จมน้ำ": {
         "emoji": "🌊",
         "title": "จมน้ำ",
+        "image": "https://github.com/pipi889/EmergencyHelpBot/blob/main/images%20(8).jpg?raw=true",
         "steps": [
             "นำผู้ป่วยออกจากน้ำให้เร็วและปลอดภัยที่สุด (โดยไม่เสี่ยงต่อตนเอง)",
             "โทร 1669 ทันที",
