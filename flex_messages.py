@@ -117,18 +117,16 @@ def build_flex(case_key, case_data):
     )
 
     body_contents.append(SeparatorComponent(margin="md"))
-    
-   # รูปภาพประกอบ
-if case_data.get("image"):
-    body_contents.append(
-        ImageComponent(
-            url=case_data["image"],
-            size="full",
-            aspect_ratio="16:9",
-            aspect_mode="fit",
+       # รูปภาพประกอบ
+    if case_data.get("image"):
+        body_contents.append(
+            ImageComponent(
+                url=case_data["image"],
+                size="full",
+                aspect_ratio="16:9",
+                aspect_mode="fit",
+            )
         )
-    )
-    
     # หัวข้อย่อย: วิธีปฐมพยาบาล
     body_contents.append(
         TextComponent(
