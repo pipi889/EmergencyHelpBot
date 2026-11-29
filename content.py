@@ -664,7 +664,7 @@ CASES = {
     "แน่นหน้าอก": {
         "emoji": "❤️",
         "title": "อาการแน่นหน้าอก",
-        "image": ""image": "https://raw.githubusercontent.com/pipi889/EmergencyHelpBot/main/images%20(14).jpg",,
+        "image": "https://raw.githubusercontent.com/pipi889/EmergencyHelpBot/main/images%20(14).jpg",
         "steps": [
             "ให้ผู้ป่วยหยุดกิจกรรมทันทีและพักในท่าที่หายใจสะดวก",
             "คลายเสื้อผ้าที่รัดแน่นและช่วยให้ผู้ป่วยอยู่ในบริเวณที่อากาศถ่ายเท",
