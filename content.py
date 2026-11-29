@@ -198,6 +198,7 @@ CASES = {
     "ฮีตสโตรก": {
         "emoji": "☀️",
         "title": "ฮีตสโตรก (Heat Stroke)",
+        "image": "https://github.com/pipi889/EmergencyHelpBot/blob/main/images%20(9).jpg?raw=true",
         "steps": [
             "ย้ายผู้ป่วยเข้าที่ร่มหรือห้องเย็นทันที",
             "คลายหรือถอดเสื้อผ้าที่ไม่จำเป็นออก",
