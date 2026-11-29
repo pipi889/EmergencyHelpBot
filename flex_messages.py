@@ -126,7 +126,6 @@ if case_data.get("image"):
             size="full",
             aspect_ratio="16:9",
             aspect_mode="fit",
-            action=URIAction(uri=case_data["image"])
         )
     )
     
